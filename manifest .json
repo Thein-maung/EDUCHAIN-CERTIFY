@@ -1,0 +1,16 @@
+{
+  "name": "EduChain Myanmar",
+  "short_name": "EduChain",
+  "description": "Digital Certificate System for Myanmar",
+  "start_url": "/Educhain-certificate/",
+  "display": "standalone",
+  "background_color": "#2E8B57",
+  "theme_color": "#2E8B57",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
